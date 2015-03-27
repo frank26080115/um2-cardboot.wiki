@@ -39,3 +39,5 @@ If you already did the "first install", but for some reason, need to update to a
 Edit the makefile appropriately, as before. Using a command line, navigate to where the files are for **this** repo, run the command
 
 `make otherinstall`
+
+Note: this command can also be used if you accidentally removed the SD card bootloader
