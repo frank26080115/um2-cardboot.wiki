@@ -14,6 +14,8 @@ Important to note: any code executed inside the application region is not allowe
 
 > The Application section can never store any Boot Loader code since the SPM instruction is disabled when executed from the Application section.
 
+This is the biggest challenge to overcome, and I'll show you how I did it.
+
 ## More In-Depth View of Memory and Execution Flow
 
 ![](https://github.com/frank26080115/um2-cardboot/blob/master/wiki_images/um2factoryindepthflow.fw.png)
