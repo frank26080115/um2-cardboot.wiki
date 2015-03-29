@@ -14,7 +14,7 @@ Download a copy of **this** repo (preferably one of the release branches).
 
 ### Safety Step
 
-If you use un-modified Cura to update the Ultimaker2 with one of my released HEX files, then there is a chance that you can semi-permanently [brick](http://en.wikipedia.org/wiki/Brick_(electronics)) your Ultimaker2. Please read [[how this bootloader works|How this bootloader works]] to understand why.
+If you use un-modified Cura to update the Ultimaker2 with one of my released HEX files, then there is a chance that you can semi-permanently [brick](http://en.wikipedia.org/wiki/Brick_(electronics)) your Ultimaker2. Please read [how this bootloader works](http://eleccelerator.com/atmega2560-sd-card-bootloader-by-backdoor-code-injection) to understand why.
 
 To prevent this, there are four .py Python scripts in this repo, found under a folder called "installer", and those files can be copied (overwrite) to a folder called "avr_isp" in your Cura installation folder. If you do this, it will prevent this sort of brick from happening.
 
