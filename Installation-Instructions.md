@@ -1,4 +1,6 @@
-This project is very experimental. Proceed at your own risk. It is highly advised that you are prepared to restore the original [Arduino Mega 2560 STK500v2 bootloader](https://github.com/arduino/Arduino-stk500v2-bootloader/) by using a ISP tool or debugger.
+This project is very experimental. Proceed at your own risk.
+
+At this time, the released files are meant to be installed using a ISP tool. The default build configuration does NOT use the "injected code method" and will require a ISP tool to be connected to the circuit board.
 
 ## Prerequisites
 
@@ -25,19 +27,11 @@ Open the makefile in a text editor, and the top few lines needs to be edited:
   * Ideally, you should install Cura to a location such that the path to that location contain no spaces
 * The name of the Marlin firmware file, because you might own a standard UM2, or a UM2Go, or a UM2Extended, which all require different files
 * The serial port name of the Ultimaker2, or leave it as AUTO if you are not sure
+* If you plan on using AVRDUDE, then setup its command line arguments
 
-### Installing for the first time
+### Installing
 Using a command line, navigate to where the files are for **this** repo, run the command
 
-`make firstinstall`
+`make ispinstall`
 
-Only do this once, and pray it verifies without error
-
-### Updating Via USB
-If you already did the "first install", but for some reason, need to update to a newer firmware via USB cable, then follow these instructions
-
-Edit the makefile appropriately, as before. Using a command line, navigate to where the files are for **this** repo, run the command
-
-`make otherinstall`
-
-Note: this command can also be used if you accidentally removed the SD card bootloader
+There are two more possible targets, "firstinstall" and "updateinstall", at this time, do not use them.
