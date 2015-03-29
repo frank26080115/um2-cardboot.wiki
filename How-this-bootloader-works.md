@@ -1,0 +1,1 @@
+Please see [this webpage where I explain how this bootloader works](http://eleccelerator.com/atmega2560-sd-card-bootloader-by-backdoor-code-injection) when it is compiled with AS_SECONDARY_BOOTLOADER=1
